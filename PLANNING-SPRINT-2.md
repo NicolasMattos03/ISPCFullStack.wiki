@@ -1,4 +1,5 @@
-3-11-22 Con el grupo decidimos que hasta este momento la división de tareas quede de esta manera. (actualización de Florencia Sandin, quien creo esta sección)
+3-11-22 
+Con el grupo decidimos que hasta este momento la división de tareas quede de esta manera. (actualización de Florencia Sandin, quien creo esta sección)
 
 * Frontend página ventas: Nicolás Mattos.
 * Frontend página alquileres: Nicolás Mattos.
