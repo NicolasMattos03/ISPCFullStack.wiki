@@ -1,0 +1,1 @@
+Resolvimos el inconveniente para poder visualizar de forma correcta, indagando e investigando en fuentes de contenido relacionado al programa de MySQL Workbench ,exportando a PDF .Participamos y colaboramos por MEET : Celeste Ruiz, Claudia Sobrero,Roxana Mancuello. 
