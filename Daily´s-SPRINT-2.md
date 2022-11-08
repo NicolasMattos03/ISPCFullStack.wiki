@@ -8,3 +8,6 @@ Nos juntamos vía Meet con los chicos para organizarnos con las tareas SPRINT 2.
 * La organización de fechas de las daily vía meet fueron coordinadas entre Nahuel Onaindia y Florencia Sandin. Todo el grupo estuvo presente en las daily.
 * Se pensó agregar que miembro actualizo cada parte de la wiki con el objetivo de que pueda comprobarse de una manera mas fácil y práctica quien edito cada línea agregada, además de que sea mas legible para el equipo docente.
 * Seguimos teniendo problemas a la hora de dividir mas equitativamente las tareas por cuestiones de horarios de cada uno.
+
+
+Dia Domingo 06/11/2022: DAILY MEETING Hoy concretamos una reunión virtual con el grupo integrado por Roxana Mancuello, Celeste Ruiz y Claudia Sobrero, para lograr acuerdos, intercambiar ideas con respecto a la confección del esquema de BD y demás temas que están relacionados con lo solicitado para el SPRINT 2. También expusimos el inconveniente que tuvimos con la socialización del archivo solicitado en el Sprint 1 que no se pudo visualizar correctamente.
