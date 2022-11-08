@@ -11,3 +11,6 @@ Nos juntamos vía Meet con los chicos para organizarnos con las tareas SPRINT 2.
 
 
 Dia Domingo 06/11/2022: DAILY MEETING Hoy concretamos una reunión virtual con el grupo integrado por Roxana Mancuello, Celeste Ruiz y Claudia Sobrero, para lograr acuerdos, intercambiar ideas con respecto a la confección del esquema de BD y demás temas que están relacionados con lo solicitado para el SPRINT 2. También expusimos el inconveniente que tuvimos con la socialización del archivo solicitado en el Sprint 1 que no se pudo visualizar correctamente.
+
+Dia Lunes 07/11/2022: DAILY MEETING 
+Resolvimos el inconveniente para poder visualizar de forma correcta, indagando e investigando en fuentes de contenido relacionado al programa de MySQL Workbench ,exportando a PDF .Participamos y colaboramos por MEET : Celeste Ruiz, Claudia Sobrero,Roxana Mancuello.
