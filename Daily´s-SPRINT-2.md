@@ -18,3 +18,8 @@ Resolvimos el inconveniente para poder visualizar de forma correcta, indagando e
 
 Dia Martes 08/11/2022: DAILY MEETING 
 Nos reunimos de manera virtual para las normalizaciones de tablas. Y para coordinar nueva distribución de tareas y a la espera de la respuesta de la profesora Viviana Guillen. Participamos y colaboramos por MEET : Celeste Ruiz, Claudia Sobrero, Roxana Mancuello.
+
+
+
+Dia Martes 11/11/2022: DAILY MEETING 
+Nos reunimos para diseñar y adjuntar las Normalizaciones-Participamos y colaboramos por MEET : Celeste Ruiz, Claudia Sobrero, Roxana Mancuello.
