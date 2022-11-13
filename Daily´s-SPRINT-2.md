@@ -23,3 +23,8 @@ Nos reunimos de manera virtual para las normalizaciones de tablas. Y para coordi
 
 Dia Martes 11/11/2022: DAILY MEETING 
 Nos reunimos para diseñar y adjuntar las Normalizaciones-Participamos y colaboramos por MEET : Celeste Ruiz, Claudia Sobrero, Roxana Mancuello.
+
+
+Dia DOMINGO 13/11/2022: DAILY MEETING 
+Adjunto link de video grupal, exponiendo nuestra organización y participación grupal.
+https://www.youtube.com/watch?v=6mUe4b_MTkE
