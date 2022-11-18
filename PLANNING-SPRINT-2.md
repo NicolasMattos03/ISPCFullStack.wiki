@@ -4,13 +4,13 @@ Con el grupo decidimos que hasta este momento la división de tareas quede de es
 * Frontend página ventas: Nicolás Mattos.
 * Frontend página alquileres: Nicolás Mattos.
 * Modificar el backend de acuerdo a las correcciones: Nahuel, Roxana, Celeste, Claudia y José María.
-* Modificar github issues y milestones, uso de la wiki: Florencia Sandin, Nahuel Onaindia.
-* Añadir javascript en formulario y carrusel: Alejandro Moreno, Nahuel Onaindia.
+* Modificar github issues y millestones, uso de la wiki: Florencia Sandin, Nicolas Mattos, Celeste Ruiz, Nahuel Onaindia.
+* Añadir javascript en formulario y carrusel: Alejandro Moreno, Nicolas Mattos.
 * Hacer un commit cada uno como mínimo (esto va para el grupo en general)
 
 Para sitio institucional en WordPress:
 
-* Creación de Interfaz: Alejandro Moreno y Nahuel.  
+* Creación de Interfaz: Alejandro Moreno.  
 * Contratar un hosting y pensar dominio: Entre todos.
 
 11-11-22
